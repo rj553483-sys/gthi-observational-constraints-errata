@@ -2,7 +2,7 @@
 
 Scope & Status: This document is an empirically audited archival errata and observational-constraints note accompanying #1 GTHI_Definitive_Synthesis.pdf. It is not a submission-ready cosmology manuscript and is not intended for journal submission on its own.  
 Target Manuscript: #1 GTHI_Definitive_Synthesis.pdf (Google Drive ID: 1TMPhA6-_o9f8g9DiKpC17Lp2TKsJM6n4, SHA-256: f32bfe4502daedaed451943e3907307955322cd3393dfc057e07b8be4b1b1a96)  
-Author: Jacob J. Rasmussen — Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA (ORCID: 0009-0009-7084-6523)  
+Author: Jacob J. Rasmussen — Independent Researcher, Wisconsin, USA (ORCID: 0009-0009-7084-6523)  
 Zenodo Version DOI (v2.1): https://doi.org/10.5281/zenodo.25610758  
 Zenodo Concept DOI (all versions): https://doi.org/10.5281/zenodo.25610757  
 Date: December 24, 2026  
