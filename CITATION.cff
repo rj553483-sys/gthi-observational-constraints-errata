@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this errata audit or observational likelihood verification code, please cite it as below."
+authors:
+  - family-names: "Rasmussen"
+    given-names: "Jacob James"
+    orcid: "https://orcid.org/0009-0009-7084-6523"
+title: "GTHI Revision & Observational Constraints Errata (v2.1)"
+version: "2.1.0"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+repository-code: "https://github.com/rj553483-sys/gthi-observational-constraints-errata"
+doi: "10.5281/zenodo.25610758"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25610758"
+    description: "Zenodo archive of version 2.1 (this version)"
+  - type: doi
+    value: "10.5281/zenodo.25610757"
+    description: "Zenodo concept DOI (all versions)"

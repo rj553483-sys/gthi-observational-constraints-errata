@@ -1,0 +1,617 @@
+{
+  "title": "GTHI observational benchmark dataset (verified published values and public data)",
+  "assembled": "2026-12-24",
+  "ground_truth_policy": "Every numeric value below was read from the cited primary paper (arXiv version of the published paper, or the published table) or computed from the downloaded public data file named in 'local_files'. Nothing is fitted to or inferred for GTHI.",
+  "target": {
+    "manuscript": "#1 GTHI_Definitive_Synthesis.pdf",
+    "drive_id": "1TMPhA6-_o9f8g9DiKpC17Lp2TKsJM6n4",
+    "sha256": "f32bfe4502daedaed451943e3907307955322cd3393dfc057e07b8be4b1b1a96",
+    "errata": "GTHI Revision & Observational Constraints Errata (Drive 1vE9UZaYuV2NKfHRN_IyCNDH_7hpHIEqL6pWUdYM6KB4; local cosmology/GTHI_Revision_Errata.md)",
+    "status": "Archival; the errata is explicitly not a submission-ready cosmology manuscript."
+  },
+  "cmb_spectrum_and_temperature": {
+    "fixsen_1996": {
+      "citation": "Fixsen, D. J. et al. 1996, The Cosmic Microwave Background Spectrum from the Full COBE/FIRAS Data Set, ApJ 473, 576-587",
+      "doi": "10.1086/178173",
+      "arxiv": "astro-ph/9605054",
+      "T0_K": 2.728,
+      "T0_uncertainty_K": 0.004,
+      "T0_confidence": "95% CL",
+      "rms_deviation_from_blackbody": "< 50 ppm of the CMB peak",
+      "abs_y_upper_limit_95CL": 1.5e-05,
+      "abs_mu_upper_limit_95CL": 9e-05,
+      "dipole_amplitude_mK": 3.372,
+      "dipole_amplitude_uncertainty_mK": 0.007
+    },
+    "fixsen_2009": {
+      "citation": "Fixsen, D. J. 2009, The Temperature of the Cosmic Microwave Background, ApJ 707, 916-920",
+      "doi": "10.1088/0004-637X/707/2/916",
+      "arxiv": "0911.1955",
+      "T0_K": 2.72548,
+      "T0_uncertainty_K": 0.00057,
+      "note": "Combination of measurements from the literature; the paper's own FIRAS recalibration with WMAP gives 2.7260 +/- 0.0013 K."
+    }
+  },
+  "sn_ia_time_dilation": {
+    "blondin_2008": {
+      "citation": "Blondin, S. et al. 2008, Time Dilation in Type Ia Supernova Spectra at High Redshift, ApJ 682, 724-736",
+      "doi": "10.1086/589568",
+      "arxiv": "0804.3595",
+      "model": "aging rate = 1/(1+z)^b ; expanding universe predicts b = 1, no-time-dilation (tired light) predicts b = 0",
+      "b_all_sne": {
+        "value": 0.97,
+        "uncertainty": 0.1
+      },
+      "b_high_z_only": {
+        "value": 0.95,
+        "uncertainty": 0.1
+      },
+      "b_low_z_only": {
+        "value": 3.18,
+        "uncertainty": 1.28
+      },
+      "sample": {
+        "low_z": "22 SNe Ia, z < 0.04",
+        "high_z": "13 SNe Ia, 0.28 <= z <= 0.62"
+      },
+      "model_comparison_all_sne_table4": {
+        "one_over_1pz": {
+          "chi2": 27.0,
+          "dof": 35,
+          "gof_percent": 83.2,
+          "delta_aic": 0
+        },
+        "one_over_1pz_pow_b": {
+          "chi2": 26.9,
+          "dof": 34,
+          "gof_percent": 80.2,
+          "delta_aic": 1
+        },
+        "tired_light_no_time_dilation": {
+          "chi2": 150.3,
+          "dof": 35,
+          "gof_percent": 0.0,
+          "delta_aic": 123
+        }
+      },
+      "delta_chi2_tired_light_vs_expansion": 123,
+      "sigma_level_stated_by_authors": null,
+      "authors_wording": "unambiguously excluding models that predict no time dilation, such as Zwicky's 'tired light' hypothesis",
+      "table3_aging_rates": [
+        {
+          "sn": "1981B",
+          "z": 0.006,
+          "inv_1pz": 0.994,
+          "aging_rate": 1.099,
+          "err": 0.071
+        },
+        {
+          "sn": "1989B",
+          "z": 0.002,
+          "inv_1pz": 0.998,
+          "aging_rate": 1.036,
+          "err": 0.079
+        },
+        {
+          "sn": "1992A",
+          "z": 0.006,
+          "inv_1pz": 0.994,
+          "aging_rate": 1.04,
+          "err": 0.077
+        },
+        {
+          "sn": "1994D",
+          "z": 0.002,
+          "inv_1pz": 0.998,
+          "aging_rate": 1.011,
+          "err": 0.152
+        },
+        {
+          "sn": "1996X",
+          "z": 0.007,
+          "inv_1pz": 0.993,
+          "aging_rate": 0.886,
+          "err": 0.116
+        },
+        {
+          "sn": "1997br",
+          "z": 0.007,
+          "inv_1pz": 0.993,
+          "aging_rate": 1.12,
+          "err": 0.149
+        },
+        {
+          "sn": "1998V",
+          "z": 0.018,
+          "inv_1pz": 0.983,
+          "aging_rate": 1.047,
+          "err": 0.166
+        },
+        {
+          "sn": "1998ab",
+          "z": 0.027,
+          "inv_1pz": 0.974,
+          "aging_rate": 0.987,
+          "err": 0.151
+        },
+        {
+          "sn": "1998dm",
+          "z": 0.007,
+          "inv_1pz": 0.993,
+          "aging_rate": 0.778,
+          "err": 0.119
+        },
+        {
+          "sn": "1998eg",
+          "z": 0.025,
+          "inv_1pz": 0.976,
+          "aging_rate": 0.883,
+          "err": 0.085
+        },
+        {
+          "sn": "1999cl",
+          "z": 0.008,
+          "inv_1pz": 0.992,
+          "aging_rate": 0.87,
+          "err": 0.122
+        },
+        {
+          "sn": "1999dq",
+          "z": 0.014,
+          "inv_1pz": 0.986,
+          "aging_rate": 0.928,
+          "err": 0.055
+        },
+        {
+          "sn": "1999ej",
+          "z": 0.014,
+          "inv_1pz": 0.986,
+          "aging_rate": 1.147,
+          "err": 0.159
+        },
+        {
+          "sn": "1999gp",
+          "z": 0.027,
+          "inv_1pz": 0.974,
+          "aging_rate": 0.839,
+          "err": 0.06
+        },
+        {
+          "sn": "2000fa",
+          "z": 0.021,
+          "inv_1pz": 0.979,
+          "aging_rate": 0.884,
+          "err": 0.076
+        },
+        {
+          "sn": "2001V",
+          "z": 0.015,
+          "inv_1pz": 0.985,
+          "aging_rate": 0.973,
+          "err": 0.072
+        },
+        {
+          "sn": "2001eh",
+          "z": 0.037,
+          "inv_1pz": 0.964,
+          "aging_rate": 1.148,
+          "err": 0.107
+        },
+        {
+          "sn": "2001ep",
+          "z": 0.013,
+          "inv_1pz": 0.987,
+          "aging_rate": 0.925,
+          "err": 0.086
+        },
+        {
+          "sn": "2002ha",
+          "z": 0.014,
+          "inv_1pz": 0.986,
+          "aging_rate": 0.973,
+          "err": 0.134
+        },
+        {
+          "sn": "2003cg",
+          "z": 0.004,
+          "inv_1pz": 0.996,
+          "aging_rate": 1.006,
+          "err": 0.131
+        },
+        {
+          "sn": "2003du",
+          "z": 0.006,
+          "inv_1pz": 0.994,
+          "aging_rate": 0.909,
+          "err": 0.091
+        },
+        {
+          "sn": "2006lf",
+          "z": 0.013,
+          "inv_1pz": 0.987,
+          "aging_rate": 0.941,
+          "err": 0.11
+        },
+        {
+          "sn": "1996bj",
+          "z": 0.574,
+          "inv_1pz": 0.635,
+          "aging_rate": 0.527,
+          "err": 0.369
+        },
+        {
+          "sn": "1997ex",
+          "z": 0.361,
+          "inv_1pz": 0.735,
+          "aging_rate": 0.745,
+          "err": 0.076
+        },
+        {
+          "sn": "2001go",
+          "z": 0.552,
+          "inv_1pz": 0.644,
+          "aging_rate": 0.652,
+          "err": 0.062
+        },
+        {
+          "sn": "2002iz",
+          "z": 0.427,
+          "inv_1pz": 0.701,
+          "aging_rate": 0.655,
+          "err": 0.089
+        },
+        {
+          "sn": "b027",
+          "z": 0.315,
+          "inv_1pz": 0.76,
+          "aging_rate": 0.823,
+          "err": 0.092
+        },
+        {
+          "sn": "2003js",
+          "z": 0.363,
+          "inv_1pz": 0.734,
+          "aging_rate": 0.718,
+          "err": 0.082
+        },
+        {
+          "sn": "04D2an",
+          "z": 0.621,
+          "inv_1pz": 0.617,
+          "aging_rate": 0.567,
+          "err": 0.341
+        },
+        {
+          "sn": "2006mk",
+          "z": 0.475,
+          "inv_1pz": 0.678,
+          "aging_rate": 0.753,
+          "err": 0.06
+        },
+        {
+          "sn": "2006sc",
+          "z": 0.357,
+          "inv_1pz": 0.737,
+          "aging_rate": 0.619,
+          "err": 0.121
+        },
+        {
+          "sn": "2006tk",
+          "z": 0.312,
+          "inv_1pz": 0.762,
+          "aging_rate": 0.835,
+          "err": 0.181
+        },
+        {
+          "sn": "2007tg",
+          "z": 0.502,
+          "inv_1pz": 0.666,
+          "aging_rate": 0.687,
+          "err": 0.102
+        },
+        {
+          "sn": "2007tt",
+          "z": 0.374,
+          "inv_1pz": 0.728,
+          "aging_rate": 0.718,
+          "err": 0.108
+        },
+        {
+          "sn": "2007un",
+          "z": 0.283,
+          "inv_1pz": 0.779,
+          "aging_rate": 0.759,
+          "err": 0.135
+        }
+      ]
+    },
+    "goldhaber_2001": {
+      "citation": "Goldhaber, G. et al. 2001, Timescale Stretch Parameterization of Type Ia Supernova B-Band Light Curves, ApJ 558, 359-368",
+      "doi": "10.1086/322460",
+      "arxiv": "astro-ph/0104382",
+      "result": "Demonstrates the 1+z light-curve time-axis broadening expected from cosmological expansion (width factor w = s(1+z)); 'argues strongly against alternative explanations, such as tired light, for the redshift of distant objects.'"
+    }
+  },
+  "tolman_surface_brightness": {
+    "lubin_sandage_2001": {
+      "citation": "Lubin, L. M. & Sandage, A. 2001, The Tolman Surface Brightness Test for the Reality of the Expansion. IV., AJ 122, 1084-1103",
+      "doi": "10.1086/322134",
+      "arxiv": "astro-ph/0106566",
+      "sample": "34 early-type galaxies in Cl 1324+3011 (z=0.76), Cl 1604+4304 (z=0.90), Cl 1604+4321 (z=0.92), HST",
+      "expansion_prediction_exponent": 4,
+      "static_tired_light_prediction_exponent": 1,
+      "measured_n_expansion_frame_q0_12": {
+        "R_band": {
+          "value": 2.59,
+          "uncertainty": 0.17
+        },
+        "I_band": {
+          "value": 3.37,
+          "uncertainty": 0.13
+        }
+      },
+      "measured_n_tired_light_frame": {
+        "R_band": {
+          "value": 1.61,
+          "uncertainty": 0.13
+        },
+        "I_band": {
+          "value": 2.27,
+          "uncertainty": 0.12
+        }
+      },
+      "authors_wording": "The HST data rule out the 'tired light' model at a significance level of better than 10 sigma."
+    }
+  },
+  "sn_ia_distances_pantheon_plus": {
+    "scolnic_2022_dataset": {
+      "citation": "Scolnic, D. et al. 2022, The Pantheon+ Analysis: The Full Data Set and Light-curve Release, ApJ 938, 113",
+      "doi": "10.3847/1538-4357/ac8b7a",
+      "arxiv": "2112.03863",
+      "light_curves": 1701,
+      "distinct_sne_ia": 1550,
+      "surveys": 18
+    },
+    "brout_2022_cosmology": {
+      "citation": "Brout, D. et al. 2022, The Pantheon+ Analysis: Cosmological Constraints, ApJ 938, 110",
+      "doi": "10.3847/1538-4357/ac8e04",
+      "arxiv": "2202.04077",
+      "redshift_range": [
+        0.001,
+        2.26
+      ],
+      "Omega_M_flat_LCDM_sne_alone": {
+        "value": 0.334,
+        "uncertainty": 0.018
+      },
+      "w0_flat_wCDM_sne_alone": {
+        "value": -0.9,
+        "uncertainty": 0.14
+      },
+      "H0_with_cepheid_hosts_SH0ES_flat_wCDM": {
+        "value": 73.5,
+        "uncertainty": 1.1,
+        "units": "km/s/Mpc"
+      }
+    },
+    "riess_2022_shoes": {
+      "citation": "Riess, A. G. et al. 2022, A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the HST and the SH0ES Team, ApJL 934, L7",
+      "doi": "10.3847/2041-8213/ac5c5b",
+      "arxiv": "2112.04510",
+      "H0_baseline": {
+        "value": 73.04,
+        "uncertainty": 1.04,
+        "units": "km/s/Mpc"
+      }
+    },
+    "data_release": {
+      "repo": "https://github.com/PantheonPlusSH0ES/DataRelease",
+      "commit": "82af1443540fa9e046c317545c9b93cbbad573f8",
+      "file": "gthi_benchmark_data/Pantheon+SH0ES.dat",
+      "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+      "rows_verified": 1701,
+      "unique_CID_in_file": 1543,
+      "zHD_range_in_file": [
+        0.00122,
+        2.26137
+      ],
+      "covariance": "Pantheon+SH0ES_STAT+SYS.cov (1701 x 1701) in the same repo directory (not copied)"
+    }
+  },
+  "bao_desi_2024": {
+    "desi_2024_iii_measurements": {
+      "citation": "DESI Collaboration (Adame, A. G. et al.) 2025, DESI 2024 III: Baryon Acoustic Oscillations from Galaxies and Quasars, JCAP 04 (2025) 012",
+      "doi": "10.1088/1475-7516/2025/04/012",
+      "arxiv": "2404.03000",
+      "source_table": "Table 18 (post-reconstruction correlation function multipoles, incl. systematics)",
+      "measurements": [
+        {
+          "tracer": "BGS",
+          "z_eff": 0.3,
+          "DV_over_rd": [
+            7.93,
+            0.15
+          ]
+        },
+        {
+          "tracer": "LRG1",
+          "z_eff": 0.51,
+          "DM_over_rd": [
+            13.62,
+            0.25
+          ],
+          "DH_over_rd": [
+            20.98,
+            0.61
+          ],
+          "DV_over_rd": [
+            12.56,
+            0.15
+          ],
+          "DH_over_DM": [
+            1.542,
+            0.063
+          ],
+          "r_off": -0.445
+        },
+        {
+          "tracer": "LRG2",
+          "z_eff": 0.71,
+          "DM_over_rd": [
+            16.85,
+            0.32
+          ],
+          "DH_over_rd": [
+            20.08,
+            0.6
+          ],
+          "DV_over_rd": [
+            15.9,
+            0.2
+          ],
+          "DH_over_DM": [
+            1.193,
+            0.049
+          ],
+          "r_off": -0.42
+        },
+        {
+          "tracer": "LRG3",
+          "z_eff": 0.92,
+          "DM_over_rd": [
+            21.81,
+            0.31
+          ],
+          "DH_over_rd": [
+            17.83,
+            0.38
+          ],
+          "DV_over_rd": [
+            19.82,
+            0.18
+          ],
+          "DH_over_DM": [
+            0.818,
+            0.025
+          ],
+          "r_off": -0.393
+        },
+        {
+          "tracer": "LRG3+ELG1",
+          "z_eff": 0.93,
+          "DM_over_rd": [
+            21.71,
+            0.28
+          ],
+          "DH_over_rd": [
+            17.88,
+            0.35
+          ],
+          "DV_over_rd": [
+            19.86,
+            0.17
+          ],
+          "DH_over_DM": [
+            0.824,
+            0.022
+          ],
+          "r_off": -0.389
+        },
+        {
+          "tracer": "ELG1",
+          "z_eff": 0.95,
+          "DV_over_rd": [
+            20.01,
+            0.41
+          ]
+        },
+        {
+          "tracer": "ELG2",
+          "z_eff": 1.32,
+          "DM_over_rd": [
+            27.79,
+            0.69
+          ],
+          "DH_over_rd": [
+            13.82,
+            0.42
+          ],
+          "DV_over_rd": [
+            24.13,
+            0.36
+          ],
+          "DH_over_DM": [
+            0.498,
+            0.023
+          ],
+          "r_off": -0.444
+        },
+        {
+          "tracer": "QSO",
+          "z_eff": 1.49,
+          "DV_over_rd": [
+            26.07,
+            0.67
+          ]
+        }
+      ],
+      "note": "Values are [central, 1-sigma]. LRG3 and LRG3+ELG1 overlap in redshift and are alternatives, not independent."
+    },
+    "desi_2024_vi_constraints": {
+      "citation": "DESI Collaboration (Adame, A. G. et al.) 2025, DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations, JCAP 02 (2025) 021",
+      "doi": "10.1088/1475-7516/2025/02/021",
+      "arxiv": "2404.03002",
+      "Omega_m_flat_LCDM_desi_bao_alone": {
+        "value": 0.295,
+        "uncertainty": 0.015
+      },
+      "H0_desi_bao_plus_BBN_plus_cmb_acoustic_scale": {
+        "value": 68.52,
+        "uncertainty": 0.62,
+        "units": "km/s/Mpc"
+      },
+      "desi_plus_cmb": {
+        "Omega_m": [
+          0.307,
+          0.005
+        ],
+        "H0": [
+          67.97,
+          0.38
+        ]
+      }
+    }
+  },
+  "sparc_rotation_curves": {
+    "lelli_2016": {
+      "citation": "Lelli, F., McGaugh, S. S. & Schombert, J. M. 2016, SPARC: Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves, AJ 152, 157",
+      "doi": "10.3847/0004-6256/152/6/157",
+      "arxiv": "1606.09251",
+      "relevance": "GTHI states it uses the SPARC dataset (GTHI.pdf reference 1)."
+    },
+    "data_file": {
+      "url": "https://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c.mrt",
+      "local": "gthi_benchmark_data/SPARC_Lelli2016c.mrt",
+      "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243",
+      "galaxies_verified": 175,
+      "distance_Mpc_min_max": [
+        0.98,
+        127.8
+      ],
+      "galaxies_beyond_47p74_Mpc": 35,
+      "distance_method_counts": {
+        "1_Hubble_flow_H0_73": 97,
+        "2_TRGB": 45,
+        "3_Cepheids": 3,
+        "4_Ursa_Major_cluster": 28,
+        "5_supernovae": 2
+      },
+      "note": "97 of 175 SPARC distances are Hubble-flow distances computed assuming H0 = 73 km/s/Mpc (Table note 2). No SPARC coordinate columns (RA/Dec) exist in this table."
+    }
+  },
+  "local_files": [
+    "gthi_benchmark_data/SPARC_Lelli2016c.mrt",
+    "gthi_benchmark_data/blondin2008_table3_aging_rates.json",
+    "gthi_benchmark_data/Pantheon+SH0ES.dat"
+  ]
+}
