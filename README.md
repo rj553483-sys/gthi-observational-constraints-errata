@@ -1,13 +1,20 @@
-# GTHI Revision & Observational Constraints Errata (v2.1)
+# GTHI Revision & Observational Constraints Errata (v2.1.1)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610758.svg)](https://doi.org/10.5281/zenodo.25610758)
+<!-- SCOPE-BOX-START -->
+> **Scope & Limitations (v2.1.1 — Archival Errata & Null-Result Observational Note):**
+> - **Claim tested:** Whether static Euclidean tired-light and legacy GTHI claims survive direct likelihood tests against SHA-256-verified SPARC (175 galaxies), Blondin et al. (2008) SN Ia aging, Pantheon+ (1,701 SNe Ia full STAT+SYS covariance), and DESI 2024 7-bin BAO data.
+> - **Not proven:** A new cosmological model or journal-submission cosmology manuscript (this is strictly an archival errata & falsification note separated from benchmark/code artifacts).
+> - **What would falsify it:** Primary observational data showing static tired-light fitting Pantheon+ full covariance and 7-bin DESI BAO without $>40\sigma$ / $>8\sigma$ $\Delta\chi^2$ rejection or SN Ia time dilation absent.
+<!-- SCOPE-BOX-END -->
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610757.svg)](https://doi.org/10.5281/zenodo.25610757)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Empirically Audited Archival Errata & Observational-Constraints Note**
 
 - **Author:** Jacob J. Rasmussen — Independent Researcher, Wisconsin, USA (ORCID: [0009-0009-7084-6523](https://orcid.org/0009-0009-7084-6523))
-- **Version:** `v2.1.0` (December 24, 2026 — Lead Investigator Pass 2)
-- **Zenodo Version DOI:** [10.5281/zenodo.25610758](https://doi.org/10.5281/zenodo.25610758)
+- **Version:** `v2.1.1` (December 24, 2026 — Lead Investigator Pass 2)
+- **Zenodo Version DOI:** [10.5281/zenodo.25610757](https://doi.org/10.5281/zenodo.25610757)
 - **Zenodo Concept DOI (all versions):** [10.5281/zenodo.25610757](https://doi.org/10.5281/zenodo.25610757)
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
@@ -46,7 +53,7 @@ python3 run_gthi_empirical_tests.py
 
 ## Version History
 
-- **v2.1.0 (2026-12-24):** Lead Investigator Pass 2 — adds full Pantheon+ 1,701 × 1,701 STAT+SYS covariance Cholesky GLS likelihood and complete 7-bin DESI 2024 BAO likelihood (including Lyα at `z_eff = 2.330`); archived on Zenodo (`10.5281/zenodo.25610758`).
+- **v2.1.0 (2026-12-24):** Lead Investigator Pass 2 — adds full Pantheon+ 1,701 × 1,701 STAT+SYS covariance Cholesky GLS likelihood and complete 7-bin DESI 2024 BAO likelihood (including Lyα at `z_eff = 2.330`); archived on Zenodo (`10.5281/zenodo.25610757`).
 
 ## Citation
 
@@ -58,7 +65,7 @@ python3 run_gthi_empirical_tests.py
   month        = dec,
   version      = {2.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25610758},
-  url          = {https://doi.org/10.5281/zenodo.25610758}
+  doi          = {10.5281/zenodo.25610757},
+  url          = {https://doi.org/10.5281/zenodo.25610757}
 }
 ```

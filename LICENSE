@@ -32,3 +32,9 @@ Notices:
   * No warranties are given. The license may not give you all of the
     permissions necessary for your intended use. For example, other rights such
     as publicity, privacy, or moral rights may limit how you use the material.
+
+---
+
+### Source Code License (MIT)
+
+All Python likelihood and figure scripts (`run_gthi_empirical_tests.py`, `scripts/`) are licensed under the **MIT License** (Copyright (c) 2026 Jacob J. Rasmussen), while errata text, tables, and figures remain licensed under **CC BY 4.0** above.
